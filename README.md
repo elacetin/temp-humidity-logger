@@ -69,5 +69,4 @@ The DHT11 is a low-precision sensor (about ±2 °C), so small temperature change
 
 ## What I learned
 
-- TODO: a problem I hit and how I fixed it
-- TODO: what I would improve next
+- TODO
