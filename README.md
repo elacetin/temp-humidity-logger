@@ -4,11 +4,12 @@ Measures room temperature and humidity with an Arduino, shows the readings on an
 
 ## Parts
 
-- Arduino board: TODO (e.g. Mega 2560)
+- Arduino Mega 2560
 - DHT11 temperature and humidity sensor
 - 16x2 LCD
+- 330 Ω resistor (LCD backlight)
 - Breadboard and jumper wires
-
+  
 ## Wiring
 
 | Component | Arduino pin |
@@ -27,23 +28,12 @@ Measures room temperature and humidity with an Arduino, shows the readings on an
 
 ## How it works
 
-1. The Arduino reads the DHT11 every 30 seconds.
+1. The Arduino reads the DHT11 every 3 seconds.
 2. The LCD shows both values, with a `:)` when they are in a comfortable range (20-24 °C, 30-50% humidity) and a `:(` when they are not.
 3. The Arduino sends each reading to the computer over USB serial as `temperature,humidity`.
 4. The Python script skips failed readings, saves the rest to `readings.csv` with a timestamp, and updates the live graph.
 
 ## Experiment
-
-I recorded a baseline, then changed one thing in the room at a time.
-
-| Time | Change |
-|---|---|
-| TODO | Baseline, no changes |
-| TODO | TODO |
-
-**My prediction:** TODO
-
-**What happened:** TODO
 
 ## How to run it
 
@@ -68,5 +58,3 @@ Close the graph window to stop logging.
 The DHT11 is a low-precision sensor (about ±2 °C), so small temperature changes may not show up clearly.
 
 ## What I learned
-
-- TODO
